@@ -1,4 +1,4 @@
-Let's start to use NRTCP.
+Let's start using NRTCP.
 
 After you finished the configuration, you can start to using this.
 
