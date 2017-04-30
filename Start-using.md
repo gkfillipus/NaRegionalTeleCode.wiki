@@ -12,9 +12,7 @@ Add NRTCPto your layout.
 
     `android:layout_height="wrap_content"`
 
-    `app:contentColor="@android:color/black" 
-
-/>`
+    `app:contentColor="@android:color/black" />`
 
 **step 2**
 
@@ -28,7 +26,5 @@ Add a default Region by calling app:defaultCode="61" its a good idea to put the 
 
     `app:defaultCode="61"`
 
-    `app:contentColor="@android:color/black"
-
- />`
+    `app:contentColor="@android:color/black"/>`
 
