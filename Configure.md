@@ -2,12 +2,13 @@ Let's get started using Namibia Regional Telephone Code Picker (NRTCP)
 
 **Step 1**
 
-If you are using Android Studio, just add the following code to your project root build.gradle.
+If you are using Android Studio, first download the library here [Github](https://github.com/gkfillipus/NaRegionalTeleCode) then import the library into your project, it will automatically be added to your project, if success you will see the below example
 
 `dependencies {`
-    `compile "naregionaltelecode"`
-`}`
 
-Then click the sync now button in the Android Studio toolbar to make sure that the library will be imported to the local storage.
+    `compile "naregionaltelecode"`
+
+
+`}`
 
 That's it for configuration, Let's start to using this.
