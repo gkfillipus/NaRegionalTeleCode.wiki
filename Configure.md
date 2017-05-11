@@ -6,7 +6,7 @@ If you are using Android Studio, first download the library here [Github](https:
 
 `dependencies {`
 
-    `compile "naregionaltelecode"`
+    `compile project(':naregionaltelecode')`
 
 
 `}`
