@@ -6,4 +6,4 @@ The journey: This was part of my project called the BuzHub, business contact det
 
 Now, let's get started
 
->>>>>>>Documentation coming soon<<<<<<<<<
+[config]()
