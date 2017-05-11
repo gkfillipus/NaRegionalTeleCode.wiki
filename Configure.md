@@ -11,4 +11,5 @@ If you are using Android Studio, first download the library here [Github](https:
 
 `}`
 
-That's it for configuration, Let's start to using this.
+That's it for configuration, Let's start to using this. 
+[Start using](https://github.com/gkfillipus/NaRegionalTeleCode/wiki/Start-Using)
