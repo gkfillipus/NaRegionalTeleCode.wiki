@@ -4,7 +4,7 @@ After you finished the configuration, you can start to using this.
 
 **Step 1**
 
-Add NRTCPto your layout.
+Add NRTCP to your layout.
 
 `<com.holoog.naregionaltelecode.RegionCodePicker`
 
